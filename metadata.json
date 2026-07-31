@@ -1,0 +1,6 @@
+{
+  "name": "Iglesia Restauración Familiar",
+  "description": "Aplicación oficial de la Iglesia Templo de la Restauración Familiar (TRF) - Ministerio Asamblea de Dios: eventos, peticiones de oración, contacto, ofrendas y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
